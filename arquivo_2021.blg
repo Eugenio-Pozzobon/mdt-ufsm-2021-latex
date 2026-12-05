@@ -1,7 +1,7 @@
-This is BibTeX, Version 0.99d (TeX Live 2022)
+This is BibTeX, Version 0.99d (TeX Live 2023)
 Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: arquivo_2021.aux
-The style file: abntex2-alf.bst
+The style file: abntexalfenglish.bst.bst
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Reallocated singl_function (elt_size=4) to 100 items from 50.
@@ -18,48 +18,48 @@ Reallocated glb_str_ptr (elt_size=4) to 20 items from 10.
 Reallocated global_strs (elt_size=200001) to 20 items from 10.
 Reallocated glb_str_end (elt_size=4) to 20 items from 10.
 +---------------------------------------------------------+
-| Estilo bibliográfico abntex2-alf.bst versão v-1.9.7           |
+| Estilo bibliográfico abntex2-alf.bst versão v<VERSION>           |
 | Em caso de dúvidas ou problemas com este estilo procure |
-| http://www.abntex.net.br/                               |
+| http://abntex2.googlecode.com                           |
 +---------------------------------------------------------+
-You've used 27 entries,
-            6714 wiz_defined-function locations,
-            1354 strings with 12882 characters,
-and the built_in function-call counts, 20173 in all, are:
-= -- 1995
-> -- 381
-< -- 252
-+ -- 421
+You've used 28 entries,
+            6667 wiz_defined-function locations,
+            1348 strings with 12896 characters,
+and the built_in function-call counts, 15970 in all, are:
+= -- 1323
+> -- 380
+< -- 17
++ -- 192
 - -- 121
-* -- 1262
-:= -- 2583
-add.period$ -- 87
-call.type$ -- 30
-change.case$ -- 177
-chr.to.int$ -- 46
+* -- 1043
+:= -- 2133
+add.period$ -- 86
+call.type$ -- 31
+change.case$ -- 180
+chr.to.int$ -- 43
 cite$ -- 18
-duplicate$ -- 1427
-empty$ -- 1550
+duplicate$ -- 734
+empty$ -- 1579
 format.name$ -- 556
-if$ -- 4637
-int.to.chr$ -- 8
+if$ -- 4001
+int.to.chr$ -- 9
 int.to.str$ -- 3
-missing$ -- 406
+missing$ -- 416
 newline$ -- 92
 num.names$ -- 85
-pop$ -- 416
+pop$ -- 417
 preamble$ -- 1
-purify$ -- 88
+purify$ -- 91
 quote$ -- 0
-skip$ -- 1778
+skip$ -- 1130
 stack$ -- 1
-substring$ -- 751
-swap$ -- 546
-text.length$ -- 16
+substring$ -- 530
+swap$ -- 315
+text.length$ -- 10
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 11
 warning$ -- 0
-while$ -- 120
+while$ -- 115
 width$ -- 0
-write$ -- 308
+write$ -- 307

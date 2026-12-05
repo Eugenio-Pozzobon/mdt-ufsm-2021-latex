@@ -1,0 +1,649 @@
+% % % % % % % %  MDT UFSM 2021 - ENGLISH VERSION  % % % % % % % %
+%% Base file for the document - ver. 1.0 %%
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+%% Compile with XeLaTeX + BibTeX (see README.md)
+
+
+% % % COMPILATION OPTIONS
+% % % PAGINATION
+% % % SINGLE-SIDED (FRONT ONLY): FOR DOCUMENTS WITH LESS THAN 100 PAGES
+\documentclass[oneside,openright,12pt]{ufsm_2021} %%%%% DEFAULT OPTION -> SINGLE-SIDED. FOR DOCUMENTS WITH MORE THAN 100 PAGES COMMENT THIS LINE AND UNCOMMENT THE LINE BELOW
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% DOUBLE-SIDED (FRONT AND BACK): FOR DOCUMENTS WITH MORE THAN 100 PAGES
+% \documentclass[twoside,openright,12pt]{ufsm_2021}  %%%% FOR DOCUMENTS WITH MORE THAN 100 PAGES UNCOMMENT HERE
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+
+
+
+% % % %  TEXT ENCODING
+% % % %  UTF8 IS THE DEFAULT. TO USE THE WESTERN EUROPEAN ENCODING (ISO 8859-1) UNCOMMENT THE LINE BELOW. IT ENABLES THE "latin1" OPTION OF THE "inputenc" PACKAGE
+% \oesteeuropeu
+% % % % % % % % % % %
+
+
+
+% % % % % % % % PERSONAL PACKAGES % % % % % % % %
+\usepackage{quoting}
+
+
+% % % % % % % % PERSONAL DEFINITIONS % % % % % % % %
+
+
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+
+
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % DOCUMENT DATA % % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+% % % % % % % % % % INSTITUTIONAL INFORMATION % % % % % % % % % %
+
+
+% % UFSM TEACHING CENTER
+\centroensino{Center of Natural and Exact Sciences}  %%% FULL NAME
+\centroensinosigla{CCNE}  %%% ACRONYM
+
+% % UFSM COURSE / PROGRAM
+% % The program name is written in English word order:
+% % \nivelensino + \statuscurso + "in" + \curso  ->  "Graduate Program in Some Course"
+% % Examples: {Graduate}{Program}, {Undergraduate}{Course}, {Specialization}{Course}
+\nivelensino{Graduate}  %%%%%%% EDUCATION LEVEL
+\curso{Some Course}   %%%%% FULL NAME OF THE COURSE
+\ppg{PPGSOME}   %%%%%% ACRONYM
+\statuscurso{Program}  %%%% STATUS = {Program} or {Course}
+% \nomeprograma{Professional Master's Program in Some Course}  %%%% OPTIONAL: writes the full program name yourself (overrides the three lines above on the cover and title page)
+% \EAD  %%%% for distance learning courses
+% % % %  CAMPUS OR POLE LOCATION
+\cidade{Santa Maria}
+\estado{RS}
+
+
+% % % % % % % % % % AUTHOR INFORMATION % % % % % % % % % %
+\author{John Doe}   %%%%% AUTHOR OF THE DOCUMENT
+\sexo{M} %%%% AUTHOR'S GENDER -> M=male   F=female (ONLY USED ON THE PORTUGUESE "RESUMO" PAGE: AUTOR/AUTORA)
+\grauensino{Doctoral}    %%%%%%%% DEGREE LEVEL, AS AN ADJECTIVE: {Doctoral}, {Master's}, ... (USED IN THE DOCUMENT TYPE: "Doctoral Thesis")
+\grauobtido{Doctor}    %%%%% DEGREE OBTAINED: {Doctor}, {Master}, {Bachelor}, {Specialist}, ...
+\email{john.doe@email.com}   %%%% E-MAIL FOR THE CATALOGRAPHIC CARD (COPYRIGHT) - MANDATORY
+\endereco{Street of Something, n. 123} %%%% ADDRESS FOR THE CATALOGRAPHIC CARD (COPYRIGHT) (OPTIONAL FIELD -- COMMENT THE LINE IF YOU DO NOT WANT TO SHOW IT)
+\fone{11 2222 3333}   %%%% PHONE FOR THE CATALOGRAPHIC CARD (COPYRIGHT) FORMAT {11 2222 3333} (OPTIONAL FIELD -- COMMENT THE LINE IF YOU DO NOT WANT TO SHOW IT)
+\fax{11 2222 3333}   %%%% FAX FOR THE CATALOGRAPHIC CARD (COPYRIGHT) FORMAT {11 2222 3333} (OPTIONAL FIELD -- COMMENT THE LINE IF YOU DO NOT WANT TO SHOW IT)
+
+
+% % % % % % % % % % EXAMINATION COMMITTEE INFORMATION % % % % % % % % % %
+% NOTES: THE ADVISOR FIELD IS MANDATORY AND MUST NOT BE COMMENTED
+% % % % % %    THE OTHER MEMBERS (CO-ADVISOR AND OTHER PROFESSORS) DO NOT APPEAR ON THE APPROVAL PAGE WHEN COMMENTED (THE APPROVAL PAGE LAYOUT IS PREPARED FOR THE ADVISOR AND UP TO 4 MORE MEMBERS)
+\orientador{John Smith}{Dr}{AAAA}{M}{P}  %%% ADVISOR: {NAME}{TITLE ACRONYM}{INSTITUTION ACRONYM}{GENDER} M=male F=female {COMMITTEE ROLE?} P=president  M=member  N=not part of the committee
+\coorientador{Mary Johnson}{Dr}{AAAA}{F}{M} %%% CO-ADVISOR: {NAME}{TITLE ACRONYM}{INSTITUTION ACRONYM}{GENDER} M=male F=female {COMMITTEE ROLE?} P=president  M=member  N=not part of the committee
+\bancaum{Committee Member One}{Dr}{AAAA}{F}{M}  %%% FIRST COMMITTEE MEMBER: {NAME}{TITLE ACRONYM}{INSTITUTION ACRONYM}{GENDER} M=male F=female {COMMITTEE ROLE?} P=president  M=member  N=not part of the committee
+%\bancadois{Committee Member Two}{Dr}{BBBB}  %%% SECOND COMMITTEE MEMBER: {NAME}{TITLE ACRONYM}{INSTITUTION ACRONYM}
+%\bancatres{Committee Member Three}{Dr}{CCCC} %%% THIRD COMMITTEE MEMBER: {NAME}{TITLE ACRONYM}{INSTITUTION ACRONYM}
+%\bancaquatro{Committee Member Four}{Dr}{DDDD} %%% FOURTH COMMITTEE MEMBER: {NAME}{TITLE ACRONYM}{INSTITUTION ACRONYM}
+%\bancacinco{Committee Member Five}{Dr}{EEEE} %%% FIFTH COMMITTEE MEMBER: {NAME}{TITLE ACRONYM}{INSTITUTION ACRONYM}
+% \supervisor{Jane Roe}{Dr}{COMPANY}{F}{N} %%% SUPERVISOR (for internships): {NAME}{TITLE ACRONYM}{INSTITUTION ACRONYM}{GENDER} M=male F=female {COMMITTEE ROLE?} P=president  M=member  N=not part of the committee
+
+
+
+% % % % % % % % % % DEFENSE BY VIDEOCONFERENCE (MEMORANDUM 04/2016 UFSM CENTRAL LIBRARY)
+\videoconferencia % % % % WHEN THE STUDENT DEFENDS BY VIDEOCONFERENCE (ALLOWED BY ARTICLE 82 OF THE PRPGP/UFSM GENERAL RULES). FOR IN-PERSON DEFENSES COMMENT THIS LINE
+% % % % WHEN A COMMITTEE MEMBER JOINS BY VIDEOCONFERENCE, INDICATE THE MEMBER ACCORDING TO THE LIST BELOW. OTHERWISE KEEP THE WORD "NAO". THE PRPGP RULES (ARTICLE 83) ALLOW UP TO 2 MEMBERS
+\videoconferenciabancap{NAO}  %%%% FIRST MEMBER
+\videoconferenciabancas{NAO}  %%%%% SECOND MEMBER
+% % O > ADVISOR
+% % CO > CO-ADVISOR
+% % 1 > COMMITTEE MEMBER ONE
+% % 2 > COMMITTEE MEMBER TWO
+% % 3 > COMMITTEE MEMBER THREE
+% % 4 > COMMITTEE MEMBER FOUR
+% % 5 > COMMITTEE MEMBER FIVE
+% % S > SUPERVISOR
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+
+
+% % % % % % % % % % DOCUMENT INFORMATION % % % % % % % % % %
+% % % %  TITLE AND SUBTITLE: TOGETHER THEY SHOULD NOT EXCEED 3 LINES ON THE COVER.
+% IF THE DOCUMENT HAS A SUBTITLE, ADD ':' AT THE END OF THE TITLE
+\titulo{Title of the document in English:} %% NO NEED TO CAPITALIZE
+% % % %  THE SUBTITLE IS OPTIONAL. IF NOT USED, COMMENT THE LINE BELOW
+\subtitulo{subtitle of the document in English} %% NO NEED TO CAPITALIZE
+
+% % % %  TITLE AND SUBTITLE IN PORTUGUESE (SHOWN ON THE "RESUMO" PAGE)
+% % % %  IF COMMENTED, THE ENGLISH TITLE IS USED ON THE "RESUMO" PAGE
+\tituloportugues{Título do trabalho em português:} %% NO NEED TO CAPITALIZE
+\subtituloportugues{subtítulo do trabalho em português} %% NO NEED TO CAPITALIZE
+
+% % % CONCENTRATION AREA OF THE DOCUMENT (CNPQ)
+\areaconcentracao{CNPq Concentration Area}
+% % % DOCUMENT TYPE - KEEP ONLY ONE LINE UNCOMMENTED
+\tese  %% <\grauensino> Thesis -> "Doctoral Thesis"
+% \qualificacao %% <\grauensino> Qualifying Exam -> "Doctoral Qualifying Exam" or "Master's Qualifying Exam"
+% \dissertacao %% <\grauensino> Dissertation -> "Master's Dissertation"
+% \monografia %% Monograph
+% \monografiag  %% Monograph (does not show the concentration area)
+% \tf  %% <\grauensino> Final Project
+% \tfg  %% Undergraduate Final Project (does not show the concentration area)
+% \tcc  %% Course Completion Work
+% \tccg  %% Course Completion Work (does not show the concentration area)
+% \relatorio  %% Internship Report (does not show the concentration area)
+% \generico   %%% Any other type of document. The fields below must also be filled in
+%     \tipogenerico{Type of document in English}
+%     \graugenerico{Electrical Engineer}
+% % % DEFENSE DATE
+\data{15}{12}{2011} %% FORMAT {DD}{MM}{YYYY}
+
+
+
+% % % % %  SOME PRE-TEXTUAL ELEMENTS
+% % % % COMMENT THE COMMAND LINE IF YOU DO NOT WANT TO USE THEM
+% % % EPIGRAPH
+\epigrafe{Winter is coming!}{Stark family} % FIELDS -> {Text}{Author}
+% % % DEDICATION
+\dedicatoria{To those who will come after us}
+% % % %  ACKNOWLEDGMENTS
+\agradecimentos{
+To my advisor, for the guidance and patience throughout this work.
+
+To my family and friends, for their support.
+
+This study was financed in part by the Coordenação de Aperfeiçoamento de Pessoal de Nível Superior - Brasil (CAPES) - Finance Code 001.
+}
+
+% % % % %  RESUMO (IN PORTUGUESE) AND KEYWORDS - MANDATORY FOR MDT-UFSM
+% % % % %  Even when the document is written in English, the abstract in Portuguese is mandatory.
+\resumo{
+Escreva seu resumo em português aqui! Você pode digitá-lo diretamente neste arquivo ou usar o comando input. O resumo deve ter apenas uma página, desde o cabeçalho até as palavras-chave. Caso seu resumo seja maior, use comandos para diminuir espaçamento e fonte (até um mínimo de 10pt) no texto. Segundo a MDT, é preciso que os resumos tenham, no máximo, 250 palavras para trabalhos de conclusão de curso de graduação, pós-graduação e iniciação científica e até 500 palavras para dissertações e teses.
+}
+\palavrachave{Palavra-chave 1. Palavra-chave 2. Palavra-chave 3. (...)}
+% "... at least three keywords, starting with capital letters, each
+% term separated from the others by a period, and also ending with
+% a period." MDT 2012
+
+% % % % %  ABSTRACT (IN ENGLISH) AND KEYWORDS - MANDATORY FOR MDT-UFSM
+\abstract{
+Write your abstract here! You can type it directly in this file or use the input command. The abstract must fit in a single page, from the header to the keywords. If your abstract is longer, use commands to reduce the spacing and the font size (down to a minimum of 10pt). According to the MDT, abstracts must have at most 250 words for undergraduate, graduate and scientific initiation final works, and up to 500 words for dissertations and theses.
+}
+\keywords{Keyword 1. Keyword 2. Keyword 3. (...)}
+
+% % % % %  ORDER OF THE ABSTRACTS
+% % % % %  BY DEFAULT THE "RESUMO" (PORTUGUESE) COMES FIRST, FOLLOWED BY THE "ABSTRACT".
+% % % % %  UNCOMMENT THE LINE BELOW TO PUT THE ENGLISH ABSTRACT FIRST.
+% \abstractfirst
+
+
+% % %  LISTS AND SPECIAL PAGES
+% % %  ALL LISTS ARE ENABLED BY DEFAULT. UNCOMMENT A LINE BELOW TO HIDE THE CORRESPONDING LIST
+
+% % LIST OF FIGURES
+% \semfiguras   %%(WHEN ENABLED, THE LIST IS NOT SHOWN)
+% % LIST OF GRAPHS
+% \semgraficos   %%(WHEN ENABLED, THE LIST IS NOT SHOWN)
+% % LIST OF ILLUSTRATIONS
+% \semilustracoes  %%(WHEN ENABLED, THE LIST IS NOT SHOWN)
+% % LIST OF TABLES
+% \semtabelas   %%(WHEN ENABLED, THE LIST IS NOT SHOWN)
+% % LIST OF CHARTS
+% \semquadros   %%(WHEN ENABLED, THE LIST IS NOT SHOWN)
+% % LIST OF APPENDICES
+% \semapendices  %%(WHEN ENABLED, THE LIST IS NOT SHOWN)
+% LIST OF ANNEXES
+% \semanexos   %%(WHEN ENABLED, THE LIST IS NOT SHOWN)
+
+
+% % % %  LIST OF ABBREVIATIONS - TABULAR ENVIRONMENT
+%%%%%%%% to remove it, comment the lines below.
+\abreviaturamax{ABBRMAX} %%%% put the longest abbreviation here (indentation)
+\listadeabreviaturas{
+	ABBR1 & Full name of abbreviation 1 \\
+	ABBR2 & Full name of abbreviation 2 \\
+	ABBRMAX &	Full name of the longest abbreviation \\
+}
+
+
+% % % %  LIST OF ACRONYMS - TABULAR ENVIRONMENT
+%%%%%%%% to remove it, comment the lines below.
+\siglamax{ACRMAX} %%%% put the longest acronym here (indentation)
+\listadesiglas{
+ACR1 & Full name of acronym 1 \\
+ACR2 & Full name of acronym 2 \\
+ACRMAX &	Full name of the longest acronym \\
+}
+
+
+% % % %  LIST OF SYMBOLS
+%%%%%%%% NOTE: the content between brackets \item[] is a math environment
+%%%%%%%% to remove it, comment the lines below.
+\simbolomax{(Re)2} %%%% put the widest symbol here (indentation)
+\listadesimbolos{
+\item[u_*]	Friction velocity scale
+\item[w_*]	Convective velocity scale
+\item[(Re)^2]	Widest symbol of the list
+}
+
+
+% % % CATALOGRAPHIC CARD
+% \semcatalografica  %%%%  (WHEN ENABLED, THE CATALOGRAPHIC CARD IS NOT SHOWN). IT NEEDS THE FILE ficha_catalografica.pdf
+% % % THE CATALOGRAPHIC CARD PROVIDED BY UFSM IS AN A4 PDF
+% % % IT CAN BE GENERATED AT http://cascavel.ufsm.br/ficha_catalografica/
+% % % THE COMMANDS BELOW DEFINE THE MARGINS USED TO CROP THE PDF AND INSERT IT AS A FIGURE IN THE DOCUMENT
+\margemesquerda{1.9}   %%%% LEFT CROP IN CM
+\margemdireita{1.5}   %%%% RIGHT CROP IN CM
+\margemsuperior{2.75}  %%%% TOP CROP IN CM
+\margeminferior{2.9} %%%% BOTTOM CROP IN CM
+% % %  TIP: PRINT A COPY OF THE CATALOGRAPHIC CARD AND MEASURE THE MARGINS!
+
+
+
+
+
+% % ERRATA PAGE (basic version...can be improved)
+% % to remove it, comment the lines below.
+% % it must be filled in as a tabular environment with four columns:
+% % page & line & where it reads & should read \\
+\errata{
+10   &    10    & wrong   & right \\
+\hline
+12    &    5     & wrong with a longer text & right now with a longer text\\
+\hline
+13   &    3    & $x^2$   & $2x$\\
+}
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % %  FORMATTING OPTIONS % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % FONTS: uncomment one of the options. if none is enabled, the class uses the default LaTeX font
+
+%% helvetica
+\usepackage[scaled]{helvet}
+\renewcommand*\familydefault{\sfdefault}
+
+%% arial
+% \renewcommand{\rmdefault}{phv} % Arial
+% \renewcommand{\sfdefault}{phv} % Arial
+
+%%times
+% \usepackage{mathptmx}
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % %  BEGINNING OF THE DOCUMENT  % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+
+\begin{document}
+
+
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+\pretextual  %%%% GENERATES THE PRE-TEXTUAL PAGES
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % BODY OF THE DOCUMENT - INCLUDE YOUR TEXTS HERE
+% % % % % SUGGESTION -> USE EXTERNAL FILES WITH THE \input COMMAND
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % BEGINNING OF THE TEXTUAL PAGES % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+\chapter{Introduction}
+
+\par Write your introduction here!
+
+\par This document is, at the same time, the template and the user guide of the English version of the \LaTeX{} class for the Structure and Presentation Manual of Monographs, Dissertations and Theses (MDT) of the Federal University of Santa Maria (UFSM). It is meant for documents written in English: all pre-textual elements (cover, title page, approval page, lists and table of contents) are written in English, while the \textit{resumo} is kept in Portuguese, since the abstract in the vernacular language is mandatory \cite{man:MDTUFSM2015}.
+
+\begin{sloppypar}
+\noindent\hspace{1.25cm}All the information about the document is filled in the preamble of the file \textit{arquivo\_2021.tex}, before the \textit{$\backslash$begin$\{$document$\}$} command. The class then builds the pre-textual pages automatically with the \textit{$\backslash$pretextual} command. Only the textual part, the references, the appendices and the annexes need to be written after it.
+\end{sloppypar}
+
+\section{Document types}
+
+\par The type of document is chosen with a single command in the preamble. It defines the text shown on the title page and on the approval page. Chart~\ref{quadro:tipos} lists all the available types and how they appear in this English version.
+
+\begin{quadro}[ht]
+	\caption{\label{quadro:tipos}Document types available in the English version of the class.}
+	\centering
+	\small
+	\begin{tabular}{|l|l|c|}
+		\hline
+		\textbf{Command} & \textbf{Type shown in the document} & \textbf{Concentration area?} \\
+		\hline
+		$\backslash$tese & $<$grauensino$>$ Thesis & yes \\
+		\hline
+		$\backslash$qualificacao & $<$grauensino$>$ Qualifying Exam & yes \\
+		\hline
+		$\backslash$dissertacao & $<$grauensino$>$ Dissertation & yes \\
+		\hline
+		$\backslash$monografia & Monograph & yes \\
+		\hline
+		$\backslash$monografiag & Monograph & no \\
+		\hline
+		$\backslash$tf & $<$grauensino$>$ Final Project & yes \\
+		\hline
+		$\backslash$tfg & Undergraduate Final Project & no \\
+		\hline
+		$\backslash$tcc & Course Completion Work & yes \\
+		\hline
+		$\backslash$tccg & Course Completion Work & no \\
+		\hline
+		$\backslash$relatorio & Internship Report & no \\
+		\hline
+		$\backslash$generico & defined by $\backslash$tipogenerico$\{\}$ & no \\
+		\hline
+	\end{tabular}
+	\fonte{The author.}
+\end{quadro}
+
+\begin{sloppypar}
+\noindent\hspace{1.25cm}For example, with \textit{$\backslash$tese}, \textit{$\backslash$grauensino$\{$Doctoral$\}$}, \textit{$\backslash$grauobtido$\{$Doctor$\}$}, \textit{$\backslash$nivelensino$\{$Graduate$\}$}, \textit{$\backslash$statuscurso$\{$Program$\}$} and \textit{$\backslash$curso$\{$Some Course$\}$}, the title page reads: ``Doctoral Thesis presented to the Graduate Program in Some Course, Concentration Area in \ldots, of the Federal University of Santa Maria (UFSM, RS), as a partial requirement for obtaining the degree of \textbf{Doctor in Some Course}''. If the program has a different name, it can be written in full with \textit{$\backslash$nomeprograma$\{\}$}.
+\end{sloppypar}
+
+\section{Main differences from the Portuguese version}
+
+\par The command names are the same as in the Portuguese version, so a document can be moved from one version to the other by changing only the texts. The differences are:
+
+\begin{itemize}
+	\item \textit{$\backslash$titulo} and \textit{$\backslash$subtitulo} receive the title in English, which is used on the cover, title page, approval page and abstract;
+	\item \textit{$\backslash$tituloportugues} and \textit{$\backslash$subtituloportugues} receive the title in Portuguese, which is used on the \textit{resumo} page;
+	\item \textit{$\backslash$grauensino} is written as an adjective (Doctoral, Master's) and \textit{$\backslash$grauobtido} as a noun (Doctor, Master);
+	\item the \textit{resumo} comes before the abstract by default. The \textit{$\backslash$abstractfirst} command inverts this order;
+	\item the references are formatted with the English bibliography style \textit{abntexalfenglish.bst}, selected with \textit{$\backslash$bibliographystyle$\{$abntexalfenglish$\}$} right before the bibliography;
+	\item the floating environments have English names: \textit{quadro} is shown as ``Chart'', \textit{grafico} as ``Graph'' and \textit{ilustracao} as ``Illustration''. The \textit{$\backslash$fonte} command writes ``Source:'' and can also be called as \textit{$\backslash$source}.
+\end{itemize}
+
+
+\chapter{Some notes about the bibliography}
+
+
+\par The file \textit{referencias.bib} is the default references file of this template. To change it, modify the argument between braces in the bibliography command, at the end of this file.
+
+
+   \section{Citation models}
+      \par The references file also contains examples of different kinds of references. All of them can be cited with \textit{$\backslash$cite$\{$label$\}$} or \textit{$\backslash$citeonline$\{$label$\}$}, depending on the citation style\footnote{This is a footnote test.}.
+
+	\par Works that guided the research can also be included in the bibliography, even when they are not cited in the text, with the \textit{$\backslash$nocite$\{$label$\}$} command. Several works can also be cited together, for example:
+
+	\begin{center}\rule{0.5\textwidth}{1pt}\\$\backslash cite\{label1,label2,label3,...\}$\end{center}
+
+	\begin{verbatim}
+	The northern winds do not move mills \cite{tcc:mintegui2014,
+	diss:anabor2004, tese:anabor2008, livro:halliday28ed,
+	livro:fedorova:v1, site:amsglo:fog}.
+	\end{verbatim}
+
+	\par The northern winds\footnote{This is a footnote test.} do not move mills \cite{tcc:mintegui2014,diss:anabor2004,tese:anabor2008,livro:halliday28ed,livro:fedorova:v1,site:amsglo:fog}.
+
+        \begin{center}\rule{0.5\textwidth}{1pt}\\$\backslash citeonline\{label1,label2,label3,...\}$\end{center}
+
+	\begin{verbatim}
+	According to \citeonline{cap:livro:djuric1994, livro:aris1989,
+	livro:cotton1989, cap:livro:wyngaard1981, livro:fedorova:v1,
+	artigo:fujita1981,puhalesBLT2010,artigo:janjic2002,
+	cbmet:anabor2012,site:wrfhome}, the northern winds do not move mills.
+	\end{verbatim}
+
+        \par According to \citeonline{cap:livro:djuric1994, livro:aris1989, livro:cotton1989, cap:livro:wyngaard1981, livro:fedorova:v1, artigo:fujita1981,puhalesBLT2010,artigo:janjic2002,cbmet:anabor2012,site:wrfhome}, the northern winds\footnote{This is a footnote test.} do not move mills.
+        \begin{center}\rule{0.5\textwidth}{1pt}\end{center}
+         \par NOTE: Works with more than three authors are shown with the abbreviation ``et al.'' in the text, but all the names are listed in the bibliography (UFSM rule, defined in the abntex2cite options inside the class file).
+
+  \subsection{The \textit{apud} command}
+
+  \par An \textit{apud} citation is used when you cite an author through another work, without having read the original source. In this case the citation is made as follows:
+  \begin{center}
+  \rule{0.5\textwidth}{1pt}\\
+  $\backslash apud\{work\_cited\_in\_the\_work\_read\}\{work\_read\}$ \\
+  \end{center}
+\begin{verbatim}
+About the general circulation of the atmosphere, it can be said
+that the northern winds do not move mills
+\apud{apud:richardson1922}{livro:monin:v1}.
+\end{verbatim}
+
+  About the general circulation of the atmosphere, it can be said that the northern winds do not move mills \apud{apud:richardson1922}{livro:monin:v1}.
+\begin{center}\rule{0.5\textwidth}{1pt}\end{center}
+  \par In this case, only the work that was read appears in the bibliography, and not the work referenced by it. For this to happen, the work that was read must be included normally in the \textit{referencias.bib} file, while the indirectly cited work must be included with the \textit{@hidden} entry type, as shown in the references file\footnote{This is a footnote test.}.
+
+      \subsubsection{\textit{Apud on line}}
+
+
+      \par The \textit{apudonline} command works the same way as the \textit{apud} command described above. The term \textit{on line} refers to the \textit{$\backslash$citeonline$\{$label$\}$} command defined in abnTeX. In this case the citation is made as follows:
+      \begin{center}
+      \rule{0.5\textwidth}{1pt}
+            $\backslash apudonline\{work\_cited\_in\_the\_work\_read\}\{work\_read\}$ \\
+	    \end{center}
+
+ \begin{verbatim}
+According to \apudonline{apud:richardson1922}{livro:monin:v1},
+the northern winds do not move mills.
+\end{verbatim}
+
+            According to \apudonline{apud:richardson1922}{livro:monin:v1}, the northern winds do not move mills.
+
+\subsubsection{Long quotation}
+
+\par Quotations with more than three lines are written in a separate paragraph, with a 4 cm left indentation, font size 10 and single spacing:
+
+	\begin{quoting}[rightmargin=0cm,leftmargin=4cm]
+		\begin{singlespace}
+			{\footnotesize
+				\noindent Text of the quotation without paragraph indentation and with a 4 cm left margin, font size 10 and single line spacing. Long quotations are used when the reproduced excerpt has more than three lines, so that it is clearly separated from the text of the author of the document. End the quotation with a period before the citation \cite{man:MDTUFSM2015}.
+			}
+		\end{singlespace}
+	\end{quoting}
+
+       \paragraph{Quinary section test}
+
+       \par Text of the quinary section. The class numbers up to five levels of sections: chapter, section, subsection, subsubsection and paragraph.
+
+
+         \chapter{Tables, figures, charts, illustrations and graphs}
+
+         \par In the UFSM MDT there is a clear difference between tables and charts (\textit{quadros}) regarding their presentation. Here, tables are inserted with the traditional \textit{table} environment. From this simple model:
+
+         \begin{verbatim}
+		\begin{table}[ht]
+		\centering
+		\caption{Table model for the MDT-UFSM.}
+		\begin{tabular}{ c c c }
+		\hline
+		Avocado & Banana & Cinnamon \\
+		\hline
+		21 & 34 & 56 \\
+		-3 & 245 & 23 \\
+		-25 & -0.57 & 2 \\
+                \hline
+                 \end{tabular}
+		\fonte{Adapted from \citeonline{livro:halliday28ed}.}
+		\end{table}
+	  \end{verbatim}
+
+         \noindent the result is:
+
+         \begin{table}[ht]
+         \centering
+         \caption{Table model for the MDT-UFSM.}
+         \begin{tabular}{ c c c }
+         \hline
+         Avocado & Banana & Cinnamon \\
+         \hline
+         21 & 34 & 56 \\
+         -3 & 245 & 23 \\
+         -25 & -0.57 & 2 \\
+         \hline
+         \end{tabular}
+          \fonte{Adapted from \citeonline{livro:halliday28ed}.}
+         \end{table}
+
+         \par Note that a new command was also defined: ``fonte'' (or its English alias ``source''). It indicates the source of the table when needed, and it can also be used in the other environments.
+
+         \par To insert charts (\textit{quadros}), a new environment was created: ``quadro''. It is used in the same way as a table, with the tabular environment. However, in this case, the vertical and horizontal lines are always present. A simple example is the following:
+
+
+         \begin{verbatim}
+	    \begin{quadro}
+   	    \caption{Chart model for the MDT-UFSM.}
+	    \centering
+	    \begin{tabular}{| c | c | c |}
+	    \hline
+	    Avocado & Banana & Cinnamon \\
+	    \hline
+	    21 & 34 & 56 \\
+	    \hline
+	    -3 & 245 & 23 \\
+	    \hline
+	    -25 & -0.57 & 2 \\
+	    \hline
+	    \end{tabular}
+	    \fonte{Adapted from \citeonline{livro:halliday28ed}.}
+	    \end{quadro}
+         \end{verbatim}
+
+         \noindent resulting in:
+
+	    \begin{quadro}
+	    \caption{Chart model for the MDT-UFSM.}
+	    \centering
+	    \begin{tabular}{| c | c | c |}
+	    \hline
+	    Avocado & Banana & Cinnamon \\
+	    \hline
+	    21 & 34 & 56 \\
+	    \hline
+	    -3 & 245 & 23 \\
+	    \hline
+	    -25 & -0.57 & 2 \\
+	    \hline
+	    \end{tabular}
+    	    \fonte{Adapted from \citeonline{livro:halliday28ed}.}
+	    \end{quadro}
+
+
+         \noindent As with tables, a list of charts is already defined. The ``fonte'' command can also be used here if needed. Remember that, in the MDT-UFSM, the captions of figures, tables, charts, illustrations and graphs must be placed above them, and the source always below.
+
+         \par Figures must be inserted with the standard \textit{figure} environment. See a simple example:
+
+         \begin{verbatim}
+	    \begin{figure}[ht]
+		\caption{\label{exepretex}Pre-textual elements of the MDT-UFSM.}
+		\centering
+		\includegraphics[width=0.6\textwidth]{figuras/pretextuais.png}
+		\fonte{Adapted from \citeonline{man:MDTUFSM2015}.}
+	    \end{figure}
+         \end{verbatim}
+
+         \begin{figure}[ht]
+     	    \caption{\label{exepretex}Sequence of the pre-textual elements of the MDT-UFSM.}
+	    \centering
+	    \includegraphics[width=0.6\textwidth]{figuras/pretextuais.png}
+            \fonte{Adapted from \citeonline{man:MDTUFSM2015}.}
+         \end{figure}
+
+	\par To insert illustrations and graphs, new environments were created: ``ilustracao'' and ``grafico''. They are similar to the ``figure'' environment, but each one generates its own list. Below are examples of the use of these new environments.
+
+	\begin{verbatim}
+	    \begin{ilustracao}[ht]
+		\caption{\label{exepretex1}Pre-textual elements of the MDT-UFSM.}
+                \centering
+		\includegraphics[width=0.6\textwidth]{figuras/pretextuais.png}
+		\fonte{Adapted from \citeonline{man:MDTUFSM2015}.}
+	    \end{ilustracao}
+         \end{verbatim}
+
+         \begin{ilustracao}[ht]
+     	    \caption{\label{exepretex1}Sequence of the pre-textual elements of the MDT-UFSM.}
+	    \centering
+	    \includegraphics[width=0.6\textwidth]{figuras/pretextuais.png}
+            \fonte{Adapted from \citeonline{man:MDTUFSM2015}.}
+         \end{ilustracao}
+
+
+	\begin{verbatim}
+	    \begin{grafico}[ht]
+		\caption{\label{exepretex3}An example of the ``grafico'' environment.}
+		\centering
+		\includegraphics[width=0.6\textwidth]{figuras/estrutura_com.pdf}
+		\fonte{The author.}
+	    \end{grafico}
+         \end{verbatim}
+
+	    \begin{grafico}[ht]
+	\caption{\label{exepretex3}An example of the ``grafico'' environment.}
+             \centering
+		\includegraphics[width=0.6\textwidth]{figuras/estrutura_com.pdf}
+		\fonte{The author.}
+	    \end{grafico}
+
+\chapter{Conclusion}
+
+	\par Conclusion of the document.
+
+	\par This template showed how to fill in the information of the document, how to choose its type and how to use citations, tables, charts, figures, illustrations and graphs according to the UFSM MDT. The pre-textual elements are generated automatically from the data given in the preamble, so the author only needs to focus on the content of the work.
+
+	\par Before submitting the final version, check the current MDT manual and the rules of your program, since some requirements, such as the order of the abstracts or the need for an errata page, may vary.
+
+
+
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % END OF THE TEXTUAL PAGES % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % BIBLIOGRAPHY  % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+\startbibliography % command that formats the bibliography according to the MDT UFSM
+\bibliographystyle{abntexalfenglish} % English version of the abntex2-alf style ("Available at", "Accessed on", ...)
+\bibliography{referencias}
+
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % APPENDICES % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+\apendice %%%% TEXTS FROM THIS POINT ON ARE CONSIDERED APPENDICES
+
+\chapter{Demonstration of something}
+        \par An appendix is a text or document written by the author of the work to complement the main argument. Here, for example, we demonstrate the sum of a finite geometric series. Let
+        \begin{equation}
+        	S_n = \sum_{k=0}^{n-1} r^k = 1 + r + r^2 + \dots + r^{n-1}, \qquad r \neq 1.
+        \end{equation}
+        \par Multiplying both sides by $r$ gives $r S_n = r + r^2 + \dots + r^{n}$. Subtracting this expression from the previous one, all intermediate terms cancel out:
+        \begin{equation}
+        	S_n - r S_n = 1 - r^n \quad \Rightarrow \quad S_n = \frac{1 - r^n}{1 - r}.
+        \end{equation}
+
+        \section{A section of the appendix}
+        \par Sections inside appendices and annexes are also numbered, as in the textual part.
+
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % ANNEXES  % % % % % % % % % % % % % % % % % % %
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+        \anexo    %%%% TEXTS FROM THIS POINT ON ARE CONSIDERED ANNEXES
+
+\chapter{Something interesting that someone else did}
+         \par An annex is a text or document \textbf{not} written by the author of the work, included to support or illustrate it. For example, the MDT manual gives the following guidelines for the spine of printed documents.
+
+        \begin{grafico}[ht]
+     	    \caption{\label{exepretex2}Guidelines for the spine of the document.}
+	    \centering
+	    \includegraphics[width=0.6\textwidth]{figuras/lombada.png}
+            \fonte{Adapted from \citeonline{man:MDTUFSM2015}.}
+         \end{grafico}
+
+\end{document}

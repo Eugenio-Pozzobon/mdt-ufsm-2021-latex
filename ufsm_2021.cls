@@ -474,9 +474,9 @@ Defesa realizada por videoconferência.
 
 \newif\if@monografiag
   \@monografiagfalse
-  \def\monografiag{\@monografiatrue\gdef\UFSM@tipo {Monografia}%
+  \def\monografiag{\@monografiagtrue\gdef\UFSM@tipo {Monografia}%
   \gdef\UFSM@tipoen{Monography}
-  \gdef\UFSM@textofolharosto{\UFSM@tipo~apresentada ao \UFSM@statuscurso~de \UFSM@nivelensino~em \UFSM@curso \if@presencial{}\else{~(EaD)}\fi da~\UFSM@instituicao~(\UFSM@instituicaosigla, RS), como requisito parcial para obtenção do grau de \textbf{\UFSM@grauobtido~em \UFSM@curso}.}}
+  \gdef\UFSM@textofolharosto{\UFSM@tipo~apresentada ao \UFSM@statuscurso~de \UFSM@nivelensino~em \UFSM@curso \if@presencial{}\else{~(EaD)}\fi~da \UFSM@instituicao~(\UFSM@instituicaosigla, RS), como requisito parcial para obtenção do grau de \textbf{\UFSM@grauobtido~em \UFSM@curso}.}}
 
 \newif\if@tf
   \@tffalse

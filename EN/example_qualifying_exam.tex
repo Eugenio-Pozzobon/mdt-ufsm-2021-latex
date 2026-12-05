@@ -1,0 +1,301 @@
+% % % % % % % %  MDT UFSM 2021  % % % % % % % % 
+%% Arquivo base para o documento - ver. 1.0 %%
+% % % % % % % % % % % % % % % % % % % % % % % % 
+
+
+% % % OPCOES DE COMPILACAO
+% % % PAGINACAO
+% % % PAGINACAO SIMPLES (FRENTE): PARA TRABALHOS COM MENOS DE 100 PAGINAS
+\documentclass[oneside,openright,12pt]{ufsm_2021} %%%%% OPCAO PADRAO -> PAGINACAO SIMPLES. PARA TRABALHOS COM MAIS DE 100 PAGINAS COMENTE ESTA LINHA E DESCOMENTE A LINHA 
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% PAGINACAO DUPLA (FRENTE E VERSO): PARA TRABALHOS COM MAIS DE 100 PAGINAS
+% \documentclass[twoside,openright,12pt]{ufsm_2021}  %%%% PARA TRABALHOS COM MAIS DE 100 PAGINAS DESCOMENTE AQUI
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+
+
+
+% % % %  CODIFICACAO DO TEXTO 
+% % % %  POR PADRAO USA-SE UTF8. PARA APLICAR A CODIFICACAO OESTE EUROPEU (ISO 8859-1) DESCOMENTE A LINHA ABAIXO. ELA ATIVA A OPCAO "latin1" DO PACOTE "inputenc"
+% \oesteeuropeu
+% % % % % % % % % % % 
+
+
+
+\usepackage{enumitem}
+% % % % % % % % PACOTES PESSOAIS % % % % % % % %  
+\usepackage{lipsum}
+\usepackage{quoting}
+\usepackage{gensymb}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{enumerate}
+\usepackage{url}
+
+\usepackage{amsmath} % Required for math equations
+%\usepackage[numbers,sort&compress,square]{natbib}
+\usepackage{booktabs} % For professional looking tables
+
+\usepackage{subcaption}
+% % % % % % % % DEFINICOES PESSOAIS % % % % % % % %
+
+
+
+
+
+
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % 
+
+
+
+
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % 
+% % % % % % % % % % % % DADOS DO TRABALHO % % % % % % % % % % % % 
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % 
+
+% % % % % % % % % % INFORMACOES INSTITUCIONAIS % % % % % % % % % % 
+
+
+% % CENTRO DE ENSINO DA UFSM
+\centroensino{Technology Center}
+\centroensinosigla{CT}  %%% SIGLA
+
+% % CURSO DA UFSM
+\nivelensino{Graduate}  %%%%%%% EDUCATION LEVEL (English word order: <Graduate> <Program> in <Electrical Engineering>)
+\curso{Electrical Engineering}   %%%%% FULL NAME
+\ppg{PPGEE}   %%%%%% SIGLA
+\statuscurso{Program}  %%%% STATUS = {Program} or {Course}
+% \EAD  %%%% para cursos EAD
+% % % %  LOCAL DO CAMPUS OU POLO
+\cidade{Santa Maria}
+\estado{RS}
+
+
+% % % % % % % % % % INFORMACOES DO AUTOR % % % % % % % % % % 
+\author{Eugênio Pozzobon}   %%%%% AUTOR DO TRABALHO
+\sexo{M} %%%% SEXO DO AUTOR -> M=masculino   F=feminino (IMPORTANTE PARA AJUSTAR PAGINAS PRE-TEXTUAIS)
+\grauensino{Doctoral}    %%%%%%%% DEGREE LEVEL AS AN ADJECTIVE -> "Doctoral Qualifying Exam"
+\grauobtido{Doctor}    %%%%% TITULO OBTIDO
+\email{eugenio.pozzobon@acad.ufsm.br}   %%%% E-MAIL PARA CATALOGRAFICA (COPYRIGHT) - OBRIGATORIO
+%\endereco{R} %%%% TELEFONE PARA CATALOGRAFICA (COPYRIGHT) (CAMPO OPICIONAL -- CASO NAO POSSUA OU NAO QUEIRA DIVULGAR COMENTE A LINHA)
+%\fone{11 2222 3333}   %%%% TELEFONE PARA CATALOGRAFICA (COPYRIGHT) FORMATO {11 2222 3333} (CAMPO OPICIONAL -- CASO NAO POSSUA OU NAO QUEIRA DIVULGAR COMENTE A LINHA)
+%\fax{11 2222 3333}   %%%% FAX PARA CATALOGRAFICA (COPYRIGHT) FORMATO {11 2222 3333} (CAMPO OPICIONAL -- CASO NAO POSSUA OU NAO QUEIRA DIVULGAR COMENTE A LINHA)
+
+
+% % % % % % % % % % INFORMACOES DA BANCA % % % % % % % % % % 
+% OBSERVACOES: O CAMPO ORIENTADOR EH OBRIGATORIO E NAO DEVE SER COMENTADO
+% % % % % %    OS DEMAIS MEMBROS DA BANCA (COOREIENTADOR E DEMAIS PROFESSORES) QUANDO COMENTADOS NAO APARECEM NA FOLHA DE APROVACAO (O LAYOUT DA FOLHA DE APROVACAO ESTA PREPARADO PARA O ORIENTADOR E ATE MAIS 4 MEMBROS NA BANCA
+\orientador{Humberto Pinheiro}{Ph.D}{UFSM}{M}{P}  %%%INFORMACOES SOBRE ORIENTADOR: OS CAMPOS SAO:{NOME}{SIGLADATITULACAO}{SIGLADAINSTITUICAO DE ORIGEM}{SEXO} M=masculino   F=feminino {PARTE DA BANCA?} P=presidente  M=Membro  N=Nao faz parte
+%\coorientador{Maria da Costa}{Dra}{AAAA}{F}{M} %%%INFORMACOES SOBRE CO-ORIENTADOR: OS CAMPOS SAO:{NOME}{SIGLA DA TITULACAO}{SIGLA DA INSTITUICAO DE ORIGEM}{SEXO} M=masculino   F=feminino {PARTE DA BANCA?} P=presidente  M=Membro  N=Nao faz parte
+\bancaum{Sarah Barber}{Dr}{OST}{F}{M}  %%%INFORMACOES SOBRE PRIMEIRO NOME DA BANCA: OS CAMPOS SAO:{NOME}{SIGLA DA TITULACAO}{SIGLA DA INSTITUICAO DE ORIGEM}{SEXO} M=masculino   F=feminino {PARTE DA BANCA?} P=presidente  M=Membro  N=Nao faz parte
+
+% Thiago 
+% Claiton
+% Sarah barber
+% Yoshi
+
+% Frederico
+% Leonardo Emerdorfer
+
+
+\bancadois{Yoshiaki Sakagami}{Dr}{IFSC}  %%%INFORMACOES SOBRE SEGUNDO NOME DA BANCA: OS CAMPOS SAO:{NOME}{SIGLA DA TITULACAO}{SIGLA DA INSTITUICAO DE ORIGEM}
+\bancatres{Thiago Lopes Trugillo Da Silveira}{Dr}{UFSM} %%%INFORMACOES SOBRE TERCEIRO NOME DA BANCA: OS CAMPOS SAO:{NOME}{SIGLA DA TITULACAO}{SIGLA DA INSTITUICAO DE ORIGEM}
+\bancaquatro{Claiton Moro Franchi}{Dr}{UFSM} %%%INFORMACOES SOBRE QUARTO NOME DA BANCA: OS CAMPOS SAO:{NOME}{SIGLA DA TITULACAO}{SIGLA DA INSTITUICAO DE ORIGEM}
+%\bancacinco{Banca Cinco}{Dra}{EEEE} %%%INFORMACOES SOBRE QUARTO NOME DA BANCA: OS CAMPOS SAO:{NOME}{SIGLA DA TITULACAO}{SIGLA DA INSTITUICAO DE ORIGEM}
+% \supervisor{Al Paccino}{Dr}{MAFIA}{M}{N} %%%INFORMACOES SOBRE SUPERVISOR (indicado para estagios): OS CAMPOS SAO:{NOME}{SIGLA DA TITULACAO}{SIGLA DA INSTITUICAO DE ORIGEM}{SEXO} M=masculino   F=feminino {PARTE DA BANCA?} P=Presidente  M=Membro  N=Nao faz parte
+
+
+
+% % % % % % % % % % REALIZACAO POR VIDEO CONFERENCIA (MEMORANDO 04/2016 BIBLIOTECA CENTRAL UFSM)
+\videoconferencia % % % % QUANDO O ACADEMICO DEFENDE POR VIDEO CONFERENCIA (PERMITIDO PELO ARTIGO 82 DO REGIMENTO GERAL DA PRPGP/UFSM). PARA DEFESAS NAS QUAIS O ACADEMICO ESTA PRESENTE COMENTE ESTA LINHA
+% % % % QUANDO UM DOS MEMBROS DA BANCA PARTICIPA POR VIDEO CONFERENCIA INDICAR O MEMBRO DE ACORDO COM A LISTA ABAIXO. CASO CONTRARIO MANTER A PALAVRA "NAO". SAO PERMITIDOS, PELO REGIMENTO PRGPGP (ARTIGO 83) ATE 2 MEMBROS 
+\videoconferenciabancap{NAO}  %%%% PRIMEIRO MEMBRO
+\videoconferenciabancas{NAO}  %%%%% SEGUNDO MEMBRO
+% % O > ORIENTADOR
+% % CO > COORIENTADOR% % % % QUANDO UM DOS MEMBROS DA BANCA PARTICIPA POR VIDEO CONFERENCIA INDICAR O MEMBRO DE ACORDO COM A LISTA ABAIXO. CASO CONTRARIO MANTER A PALAVRA "NAO". SAO PERMITIDOS, PELO REGIMENTO PRGPGP ATE 2 MEMBROS.
+% % 1 > BANCA UM
+% % 2 > BANCA DOIS
+% % 3 > BANCA TRÊS
+% % 4 > BANCA QUATRO
+% % 5 > BANCA CINCO
+% % S > SUPERVISOR
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % 
+
+
+
+% % % % % % % % % % INFORMACOES SOBRE O TRABALHO % % % % % % % % % %
+% % % %  TITULO E SUBTITULO DO TRABALHO: ELES NÃO DEVEM ULTRAPASSAR, JUNTOS, 3 LINHAS NA COMPILAÇÃO DA CAPA. 
+% SE O TRABALHO POSSUI SUBTITULO, ADICIONE ':' DENTRO DAS CHAVES ABAIXO 
+\titulo{Performance Assessment of Wind Farms Using Machine Learning Methods} %% NAO EH NECESSARIO CAPITALIZAR
+% % % %  TITULO DO TRABALHO EM INGLES
+% SE O TRABALHO POSSUI SUBTÍTULO, ADICIONE ':' DENTRO DAS CHAVES ABAIXO 
+\englishtitle{Performance Assessment of Wind Farms Using Machine Learning Methods}  %% NAO EH NECESSARIO CAPITALIZAR
+
+
+% % % % O SUBTÍTULO É OPCIONAL, SE NÃO FOR USADO AS LINHAS ABAIXO DEVEM SER COMENTADAS
+
+% SE O TRABALHO POSSUI SUBTÍTULO, ADICIONE ':' DENTRO DAS CHAVES ABAIXO 
+%\subtitulo{Subtítulo do trabalho em português} %% NAO EH NECESSARIO CAPITALIZAR
+% % % %  SUB TITULO DO TRABALHO EM INGLES
+%\subenglishtitle{Subtítulo do trabalho em inglês}  %% NAO EH NECESSARIO CAPITALIZAR
+% % % % TITLE IN PORTUGUESE, SHOWN ON THE RESUMO PAGE (IF COMMENTED, THE ENGLISH TITLE IS USED)
+%\tituloportugues{Título do trabalho em português}
+
+% % % AREA DE CONCENTRACAO DO TRABALHO (CNPQ)
+\areaconcentracao{Energy Processing}
+% % % TIPO DE TRABALHO - MANTER APENAS UMA LINHA DESCOMENTADA
+%\tese  %% Tese de <nivel de ensino>
+\qualificacao %% Exame de Qualificação de <nivel de ensino>
+% \dissertacao %% Dissertacao de <nivel de ensino>
+% \monografia %% Monografia
+% \monografiag  %% Monografia (nao exibe area de concentracao)
+% \tf  %% Trabalho Final de <nivel de ensino>
+% \tfg  %% Trabalho Final de Graduacao (nao exibe area de concentracao)
+% \tcc  %% Trabalho de Conclusao de Curso
+% \tccg  %% Trabalho de Conclusao de Curso (nao exibe area de concentracao)
+% \relatorio  %% Relatório de Estágio (nao exibe area de concentracao)
+% \generico   %%% Alternativa para aqueles cursos que nao recebem o titulo de bacharel ou licenciado. Ex: engenharia, arquitetura, etc... Os campos abaixo tambem devem ser preenchidos
+%     \tipogenerico{Tipo de trabalho em português}
+%     \tipogenericoen{Tipo de trabalho em inglês}
+%     \concordagenerico{o}
+%     \graugenerico{Engenheiro Eletricista}
+% % % DATA DA DEFESA 
+\data{09}{09}{2026} %% FORMATO {DD}{MM}{AAAA}
+
+
+
+% % % % %  ALGUMAS ENTRADAS PRE-TEXTUAIS
+% % % % CASO NAO QUEIRA UTILIZA-LAS COMENTE A LINHA DE COMANDO
+% % % EPIGRAFE
+%\epigrafe{Winter is coming!}{Família Stark} %ESTRUTURA DE CAMPOS -> {Texto}{Autor}
+% % % DEDICATORIA
+%\dedicatoria{Aos que virão depois de nós}
+% % % %  AGRADECIMENTOS
+\agradecimentos{
+}
+
+% % % % %  RESUMO E PALAVRAS CHAVE DO RESUMO - OBRIGATORIO PARA MDT-UFSM
+% % % % %  RESUMO E PALAVRAS CHAVE DO RESUMO - OBRIGATORIO PARA MDT-UFSM
+\resumo{
+pt-br
+}
+\palavrachave{Energia}
+% "... deverão constar, no mínimo, três palavras-chave, iniciadas em
+% letras maiúsculas, cada termo separado dos demais por ponto, e
+% finalizadas também por ponto." MDT 2012
+
+% % % % %  ABSTRACT E PALAVRAS CHAVE DO RESUMO - OBRIGATORIO PARA MDT-UFSM
+% % % % %  ABSTRACT E PALAVRAS CHAVE DO RESUMO - OBRIGATORIO PARA MDT-UFSM
+\abstract{
+	en
+}
+\keywords{Energy}
+
+
+% % %  ATIVACAO DE LISTAS E PAGINAS ESPECIAIS
+% % %  PARA QUE APARECAO NAO NO TEXTO DESCOMENTE A LINHA ABAIXO -> POR PADRAO TODAS ESTAO ATIVIDADAS
+
+% % LISTA DE FIGURAS 
+% \semfiguras   %%(QUANDO ATIVIDA NAO EXIBE A LISTA)
+% % LISTA DE GRAFICOS 
+\semgraficos   %%(QUANDO ATIVIDA NAO EXIBE A LISTA)
+% % LISTA DE ILUSTRACOES 
+ \semilustracoes  %%(QUANDO ATIVIDA NAO EXIBE A LISTA)
+% % LISTA DE TABELAS 
+\semtabelas   %%(QUANDO ATIVIDA NAO EXIBE A LISTA)
+% % LISTA DE QUADROS 
+\semquadros   %%(QUANDO ATIVIDA NAO EXIBE A LISTA)
+% % LISTA DE APENDICES 
+ \semapendices  %%(QUANDO ATIVIDA NAO EXIBE A LISTA)
+% LISTA DE ANEXOS 
+ \semanexos   %%(QUANDO ATIVIDA NAO EXIBE A LISTA)
+
+
+ % % %  LISTA DE ABREVIATURAS - AMBIENTE TABULAR
+%%%%%%% para não utilizar comente as linhas abaixo.
+%\abreviaturamax{OPC XML-DA} %%%% coloque aqui a maior sigla (indentacao)
+%\listadeabreviaturas{
+%}
+
+% % % %  LISTA DE SIGLAS - AMBIENTE TABULAR
+%%%%%%%% para não utilizar comente as linhas abaixo.
+%\siglamax{SIGLAMAX} %%%% coloque aqui a maior sigla (indentacao)
+%\listadesiglas{
+%SIGLA1 & Nome Completo da Sigla 1 \\
+%SIGLA2 & Nome Completo da Sigla 2 \\
+%SIGLAMAX &	Nome Completo da Sigla MAX \\
+%}
+
+
+% % % %  LISTA DE SIMBOLOS
+%%%%%%%% OBS: O espaco entre colchetes \item[] e um ambiente matematico
+%%%%%%%% para não utilizar comente as linhas abaixo.
+%\simbolomax{(Re)2} %%%% coloque aqui o maior simbolo (indentacao)
+%\listadesimbolos{
+%\item[u_*]	Escala de velocidade de fricção
+%\item[w_*]	Escala de velocidade convectiva
+%\item[(Re)^2]	Maior simbolo da lista
+%}
+
+
+% % % FICHA CATALOGRAFICA
+\semcatalografica  %%%%  (QUANDO ATIVIDA NAO EXIBE A FICHA CATALOGRAFICA NECESSITA DO ARQUIVO DA FICHA: ficha_catalografica.pdf
+% % % A FICHA CATALOGRAFICA FORNECIDA PELA UFSM EH UM PDF DO TAMANHO A4
+% % % EH POSSIVEL GERA-LA NO SITE http://cascavel.ufsm.br/ficha_catalografica/
+% % % OS COMANDOS ABAIXO DEFINEM AS MARGENS PARA CORTAR A FICHA FORNECIDA E COLOCA-LA COMO UMA FIGURA NO DOCUMENTO LATEX
+\margemesquerda{1.9}   %%%% CORTE DE MARGEM ESQUERDA EM CM
+\margemdireita{1.5}   %%%% CORTE DE MARGEM DIREITA EM CM
+\margemsuperior{2.75}  %%%% CORTE DE MARGEM SUPERIOR EM CM
+\margeminferior{2.9} %%%% CORTE DE MARGEM INFERIOR EM CM
+% % %  DICA: IMPRIMA UMA COPIA DA FICHA CATALOGRAFICA E FACA A MEDIDA DAS MARGENS!
+
+
+
+
+
+% % FOLHA DE ERRATA (versao rudimentar...pode ser aprimorado)
+% % para não utilizar comente as linhas abaixo.
+% % deve ser preenchida como um ambiente tabular de quatro colunas:
+% % pagina & linha & onde se le & leia-a se \\
+%\errata{
+%10   &    10    & errado   & certo \\
+%\hline
+%12    &    5     & errado com um texto mais longo & certo agora com um texto mais longo\\
+%\hline
+%13   &    3    & $x^2$   & $2x$\\
+%}
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % 
+
+% % % FONTES: descomente uma das opcoes. caso nenhuma seja ativada a clase usara a fonte padrao do latex
+
+%% helvetica
+\usepackage[scaled]{helvet}
+%\renewcommand*\familydefault{\sfdefault}
+
+%% arial
+% \renewcommand{\rmdefault}{phv} % Arial
+ \renewcommand{\sfdefault}{phv} % Arial
+
+
+
+% % % ENGLISH BIBLIOGRAPHY STYLE: add these lines before \end{document} when you have references
+% \startbibliography
+% \bibliographystyle{abntexalfenglish}
+% \bibliography{referencias}
+
+\begin{document}
+
+
+
+\pretextual
+
+\chapter{Introduction}
+\lipsum
+
+\end{document}
